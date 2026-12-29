@@ -1279,3 +1279,4 @@
 #sendGmail,#sendInstagram{padding:.8rem;border-radius:99px;border:1px solid #666;background:none;color:#fff;cursor:pointer}
 #bookCall{text-align:center}#bookCall[hidden]{display:none}
 @media(max-width:820px){.lead-grid{grid-template-columns:minmax(0,1fr)}.phone{order:-1}.preview{position:static}}
+.stat strong{font-size:clamp(1.1rem,2.4vw,1.7rem);padding:0 .5rem}
