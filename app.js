@@ -257,7 +257,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 document.addEventListener('DOMContentLoaded', () => {
     const EMAIL = 'buildwithtito@gmail.com';
-    const INSTAGRAM = 'titoinchrist';
+    const INSTAGRAM = 'buildwithtito';
     const CALENDLY = 'https://calendly.com/treasureproxy/strategy-call';
     const form = document.getElementById('leadForm');
     const preview = document.getElementById('preview');
